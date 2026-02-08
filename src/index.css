@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-saira: 'Saira', system-ui, sans-serif;
+  --color-brand-primary: #2fa898;
+  --color-brand-dark: #1e6a60;
+}
+
+:root {
+  --font-primary: var(--font-saira);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  font-family: var(--font-primary);
+}
